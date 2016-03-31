@@ -7,7 +7,7 @@ Après avoir inséré la carte SD dans l'ordinateur, dans la partie "Image File"
 Cette opération effacera tout ce qu'il y a sur le disque. 
 Il faut donc bien faire attention à choisir la carte SD et pas un autre disque ! 
 
-Enfin il ne reste plus qu'à cliquer sur <Copy> et attendre.
+Enfin il ne reste plus qu'à cliquer sur "Copy" et attendre.> Copy > 
 
 ***
 
