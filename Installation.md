@@ -16,3 +16,4 @@ Une fois l'opération terminée, insérez la carte SD dans le RPi, y branchez le
 # Installation de la machine virtuelle
 
 La VM a été faite avec VirtualBox, bien qu'elle soit peut-être utilisable avec d'autres logiciels (ex : VMWare), pour des raisons de compatibilité je vous conseille d'utiliser aussi VirtualBox.
+
