@@ -6,7 +6,7 @@ Dans la fenêtre qui s'ouvre, à "Project type", choisir "Executable" -> "Hello 
 
 A la page suivante, laisser les choix par défaut.
 
-"Cross compiler prefix": "arm-linux-gnueabihf-" (sans les guillemets et le "-" n'est pas une faute de frappe) "Cross compiler path" : "/home/rpi/outils_raspberry/tools/arm-bcm2708/gcc-linaro-arm-linux-gnueabihf-raspbian/bin"
+"Cross compiler prefix": `arm-linux-gnueabihf-` (sans les guillemets et le "-" n'est pas une faute de frappe) "Cross compiler path" : `/home/rpi/outils_raspberry/tools/arm-bcm2708/gcc-linaro-arm-linux-gnueabihf-raspbian/bin`
 
 "Finish" et le nouveau projet est créé.
 
@@ -19,18 +19,18 @@ Dans le bandeau à gauche, "C/C++ General" -> "Paths and Symbols"
 Choisir "[All configurations]" dans la boite "Configuration"
 
 Dans l'onglet "Includes" :
-"Add", dans "Directory" : "/home/rpi/outils_raspberry/wiringPi/include"
+"Add", dans "Directory" : `/home/rpi/outils_raspberry/wiringPi/include`
 
 Dans l'onglet "Library Paths" :
-"Add", dans "Directory" : "/home/rpi/outils_raspberry/wiringPi/lib"
+"Add", dans "Directory" : `/home/rpi/outils_raspberry/wiringPi/lib`
 
 
 De nouveau dans le bandeau à gauche, "C/C++ Build" -> "Settings"
 Onglet "Tool Settings", "Cross G++ Linker" -> Miscellaneous"
-Dans "Linker flags", ajouter "-l:libwiringPi.so.2.32"
+Dans "Linker flags", ajouter `-l:libwiringPi.so.2.32`
 
 !!! Attention !!!
-La version de wiringPi peut avoir changé depuis l'écriture de ces lignes, la fin du nom de ce fichier peut donc être à changer. Pour vérifier et savoir quel numéro mettre, vous pouvez voir le fichier dans "/home/pi/outils_raspberry/lib".
+La version de wiringPi peut avoir changé depuis l'écriture de ces lignes, la fin du nom de ce fichier peut donc être à changer. Pour vérifier et savoir quel numéro mettre, vous pouvez voir le fichier dans `/home/pi/outils_raspberry/lib`.
 
 
 # Paramétrer un projet pour se connecter au RPi
@@ -47,4 +47,5 @@ Dans cet onglet, on peut demander à Eclipse d'exécuter des commande personnali
 
 Dans "Post-build steps" , "Command" entrer 
 `scp ${ProjName} pi@adresseIP:${ProjName}` Remplacer "adresseIP" par l'adresse IP du RPi
+
 ${ProjName} est une variable d’environnement d'Eclipse, il s'agit d'une string qui contient le nom du projet. On peut donc utiliser cette commande pour tous les projets sans avoir besoin de modifier le nom.
