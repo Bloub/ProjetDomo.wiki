@@ -15,7 +15,16 @@ A la page suivante, laisser les choix par défaut.
 
 Clique droit sur le projet -> "Properties"
 
-"C/C++ General" -> "Paths and Symbols"
+Dans le bandeau à gauche, "C/C++ General" -> "Paths and Symbols"
 Choisir "[All configurations]" dans la boite "Configuration"
 
 Dans l'onglet "Includes" :
+"Add", dans "Directory" : "/home/rpi/outils_raspberry/wiringPi/include"
+
+Dans l'onglet "Library Paths" :
+"Add", dans "Directory" : "/home/rpi/outils_raspberry/wiringPi/lib"
+
+
+De nouveau dans le bandeau à gauche, "C/C++ Build" -> "Settings"
+Onglet "Tool Settings", "Cross G++ Linker" -> Miscellaneous"
+Dans "Linker flags", ajouter "-l:libwiringPi.so.2.32"  !!! Attention !!! 
