@@ -27,7 +27,7 @@ Dans l'onglet "Library Paths" :
 
 De nouveau dans le bandeau à gauche, "C/C++ Build" -> "Settings"
 Onglet "Tool Settings", "Cross G++ Linker" -> Miscellaneous"
-Dans "Linker flags", ajouter "-l:libwiringPi.so.2.32"  
+Dans "Linker flags", ajouter "-l:libwiringPi.so.2.32"
 
-!!! Attention !!! 
+!!! Attention !!!
 La version de wiringPi peut avoir changé depuis l'écriture de ces lignes, la fin du nom de ce fichier peut donc être à changer. Pour vérifier et savoir quel numéro mettre, vous pouvez voir le fichier dans "/home/pi/outils_raspberry/lib".
