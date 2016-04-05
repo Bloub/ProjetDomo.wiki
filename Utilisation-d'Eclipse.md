@@ -11,7 +11,7 @@ A la page suivante, laisser les choix par défaut.
 "Finish" et le nouveau projet est créé.
 
 
-# Paramétrer le nouveau projet
+# Paramétrer un projet pour utiliser wiringPi
 
 Clique droit sur le projet -> "Properties"
 
@@ -31,3 +31,20 @@ Dans "Linker flags", ajouter "-l:libwiringPi.so.2.32"
 
 !!! Attention !!!
 La version de wiringPi peut avoir changé depuis l'écriture de ces lignes, la fin du nom de ce fichier peut donc être à changer. Pour vérifier et savoir quel numéro mettre, vous pouvez voir le fichier dans "/home/pi/outils_raspberry/lib".
+
+
+# Paramétrer un projet pour se connecter au RPi
+
+Remote System Explorer est un plugin d'Eclipse offre des outils qui permettent, entres autres, de se connecter au RPi, d'avoir une console ssh, de gérer les fichier distants grâce à sftp.
+Pour l'installer, voir la section [Installation de RSE](https://github.com/Bloub/ProjetDomo/wiki/Installation-de-RSE).
+De plus nous pouvons automatiser le transfert de l’exécutable vers le RPi à la fin du build.
+
+***
+
+Dans le propriétés du projet, "C/C++ Build" -> "Settings" -> onglet "Build Steps"
+
+Dans cet onglet, on peut demander à Eclipse d'exécuter des commande personnalisées avant et après le build.
+
+Dans "Post-build steps" , "Command" entrer 
+`scp ${ProjName} pi@adresseIP:${ProjName}` Remplacer "adresseIP" par l'adresse IP du RPi
+${ProjName} est une variable d’environnement d'Eclipse, il s'agit d'une string qui contient le nom du projet. On peut donc utiliser cette commande pour tous les projets sans avoir besoin de modifier le nom.
