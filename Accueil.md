@@ -5,7 +5,9 @@ Cet ensemble permet d'avoir un environnement de développement pour le Raspberry
 Au démarrage du RPi, il créer un spot wifi auquel il suffit de se connecter comme n'importe quel point d'accès wifi pour accéder au RPi.
 
 [Installation](https://github.com/Bloub/ProjetDomo/wiki/Installation)
+
 [Connexion au Raspberry](https://github.com/Bloub/ProjetDomo/wiki/Connexion-au-Raspberry)
+
 [Utilisation d'Eclipse](sdbqsdbùiknjsjkbn)
 * Créer un nouveau projet
 * Paramétrer un projet pour utiliser wiringPi
