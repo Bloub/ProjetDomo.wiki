@@ -7,7 +7,7 @@ Au démarrage du RPi, il créer un spot wifi auquel il suffit de se connecter co
 
 * [Connexion au Raspberry](https://github.com/Bloub/ProjetDomo/wiki/Connexion-au-Raspberry)
 
-- [Installation](https://github.com/Bloub/ProjetDomo/wiki/Installation)
+* [Installation](https://github.com/Bloub/ProjetDomo/wiki/Installation)
 - [Installation du RPi](https://github.com/Bloub/ProjetDomo/wiki/Installation#installation-du-rpi)
 - [Installation de la machine virtuelle](https://github.com/Bloub/ProjetDomo/wiki/Installation#installation-de-la-machine-virtuelle)
 
