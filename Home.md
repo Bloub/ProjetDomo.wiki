@@ -5,17 +5,24 @@ Cet ensemble permet d'avoir un environnement de développement pour le Raspberry
 Au démarrage du RPi, il créer un spot wifi auquel il suffit de se connecter comme n'importe quel point d'accès wifi pour accéder au RPi.
 
 ***
+
 * [Installation](https://github.com/Bloub/ProjetDomo/wiki/Installation)
 - [Installation du RPi](https://github.com/Bloub/ProjetDomo/wiki/Installation#installation-du-rpi)
 - [Installation de la machine virtuelle](https://github.com/Bloub/ProjetDomo/wiki/Installation#installation-de-la-machine-virtuelle)
+
 ***
+
 * [Connexion au Raspberry](https://github.com/Bloub/ProjetDomo/wiki/Connexion-au-Raspberry)
+
 ***
+
 Cette partie n'est utile que si vous n'utilisez pas la VM (ou si vous êtes curieux de savoir ce que j'ai fait dessus)
 * [Installation d'Eclipse](https://github.com/Bloub/ProjetDomo/wiki/Installation-d'Eclipse)
 - [Installation d'Eclipse](https://github.com/Bloub/ProjetDomo/wiki/Installation-d'Eclipse#installation-declipse)
 - [Installation du plugin RSE (Remote System Explorer)](https://github.com/Bloub/ProjetDomo/wiki/Installation-d'Eclipse#installation-du-plugin-rse-remote-system-explorer)
+
 ***
+
 * [Utilisation d'Eclipse](https://github.com/Bloub/ProjetDomo/wiki/Utilisation-d'Eclipse)
 - [Créer un nouveau projet](https://github.com/Bloub/ProjetDomo/wiki/Utilisation-d'Eclipse#cr%C3%A9er-un-nouveau-projet)
 - [Paramétrer un projet pour utiliser wiringPi](https://github.com/Bloub/ProjetDomo/wiki/Utilisation-d'Eclipse#param%C3%A9trer-un-projet-pour-utiliser-wiringpi)
