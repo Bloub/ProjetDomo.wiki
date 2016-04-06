@@ -9,3 +9,14 @@ Puis on installe Eclipse et le support du C/C++ :
 
 
 # Installation du plugin RSE (Remote System Explorer)
+
+Remote System Explorer est un plugin d'Eclipse offre des outils qui permettent, entres autres, de se connecter au RPi, d'avoir une console ssh, de gérer les fichier distants grâce à sftp.
+***
+Cliquer sur "Help" → "Install New Software"
+
+Une nouvelle fenêtre s'ouvre. Dans le champs « Work with », sélectionner `Indigo Update Site - http://download.eclipse.org/releases/indigo/` (ça peut être autre chose que `Indigo` suivant la version d'Eclipse que vous utilisez).
+
+Dans la catégorie « General Purpose Tools », sélectioner `Remote System Explorer End-User Runtime` et `Remote System Explorer User Actions`.
+
+
+« Next », acceptez les conditions, « Finish », et redémarrez Eclipse.
