@@ -11,7 +11,6 @@ Enfin il ne reste plus qu'à cliquer sur "Copy" et attendre.
 
 Une fois l'opération terminée, insérez la carte SD dans le RPi, y branchez le dongle wifi et l'alimenter. Un nouveau réseau wifi devrai être disponible ("RaspiFi")
 
-***
 
 # Installation de la machine virtuelle
 
