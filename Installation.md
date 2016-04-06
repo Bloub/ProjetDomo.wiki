@@ -23,6 +23,8 @@ La machine devrai fonctionner sans problème en laissant les paramètres tels qu
 
 Une fois l'importation fine, la machine virtuelle sera dans la liste, il ne reste plus qu'à double-cliquer dessus pour la lancer et attendre qu'elle finisse de démarrer.
 
+Le nom d'utilisateur est `rpi` et le mot de passe `1234`.
+
 Raccourcis VirtualBox :
 Au démarrage de la machine ou si vous cliquer dans la fenêtre de la machine virtuelle, la sourie sera "capturée" par la machine.
 « Ctrl droit » pour libérer la sourie de la machine virtuelle.
