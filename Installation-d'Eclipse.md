@@ -16,9 +16,10 @@ Remote System Explorer est un plugin d'Eclipse offre des outils qui permettent, 
 ***
 Cliquer sur "Help" → "Install New Software"
 [[https://github.com/Bloub/ProjetDomo/blob/master/img/install_rse_1.png]]
+
 Une nouvelle fenêtre s'ouvre. Dans le champs « Work with », sélectionner `Indigo Update Site - http://download.eclipse.org/releases/indigo/` (ça peut être autre chose que `Indigo` suivant la version d'Eclipse que vous utilisez).
 
 Dans la catégorie « General Purpose Tools », sélectioner `Remote System Explorer End-User Runtime` et `Remote System Explorer User Actions`.
-
+[[https://github.com/Bloub/ProjetDomo/blob/master/img/install_rse_2.png]]
 
 « Next », acceptez les conditions, « Finish », et redémarrez Eclipse.
