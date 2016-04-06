@@ -24,4 +24,4 @@ Dans la catégorie « General Purpose Tools », sélectioner `Remote System Ex
 
 « Next », acceptez les conditions, « Finish », et redémarrez Eclipse.
 
-Vous pouvez maintenant allez dans [Utilisation d'Eclipse](https://github.com/Bloub/ProjetDomo/wiki/Utilisation-d'Eclipse) à la rubrique "RSE".
+Pour voir comment utiliser RSE, vous pouvez aller voir [ici](https://github.com/Bloub/ProjetDomo/wiki/Utilisation-d'Eclipse#se-connecter-au-rpi).
