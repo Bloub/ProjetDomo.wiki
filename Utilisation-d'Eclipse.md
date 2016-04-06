@@ -50,8 +50,8 @@ Dans « Host name », entrez l'adresse IP du Rpi ('192.168.4.1').
 « Connection name » permet d'associer un nom à cette connexion.
 [[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_1.png]]
 
-Choisir « ssh.files » → « Next »
-« processes.shell.linux » → « Next »
+Choisir « ssh.files » → « Next »,
+« processes.shell.linux » → « Next »,
 « ssh.shells » → «Finish»
 [[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_vue_2.png]]
 [[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_vue_3.png]]
