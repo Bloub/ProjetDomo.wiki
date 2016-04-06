@@ -33,6 +33,19 @@ Dans "Linker flags", ajouter `-l:libwiringPi.so.2.32`
 La version de wiringPi peut avoir changé depuis l'écriture de ces lignes, la fin du nom de ce fichier peut donc être à changer. Pour vérifier et savoir quel numéro mettre, vous pouvez voir le fichier dans `/home/pi/outils_raspberry/lib`.
 
 
+# Se connecter au RPi
+
+Dans le bandeau du haut, « Windows » → « Show View » → « Other ». 
+[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_vue_1.png]]
+
+Dans « Remote Systems » → Remote Systems »
+[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_vue_2.png]]
+
+Cela va ouvrir un nouvel onglet dans la partie du bas.
+Clique droit → « New Connection »
+
+
+
 # Paramétrer un projet pour se connecter au RPi
 
 Dans cette section, nous allons voir comment faire pour automatiser le transfert de l’exécutable vers le RPi à la fin du build.
