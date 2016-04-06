@@ -9,8 +9,3 @@ Puis on installe Eclipse et le support du C/C++ :
 
 
 # Installation du plugin RSE (Remote System Explorer)
-
-![k](khg)
-
-
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
