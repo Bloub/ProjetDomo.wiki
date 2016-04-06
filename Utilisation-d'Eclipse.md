@@ -54,9 +54,9 @@ Dans « Host name », entrez l'adresse IP du Rpi ('192.168.4.1').
 Choisir « ssh.files » → « Next »,
 « processes.shell.linux » → « Next »,
 « ssh.shells » → «Finish»
-[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_vue_2.png]]
-[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_vue_3.png]]
-[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_vue_4.png]]
+[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_2.png]]
+[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_3.png]]
+[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_4.png]]
 
 
 Sur la nouvelle connexion qui est apparue, clique droit → « Connect »
