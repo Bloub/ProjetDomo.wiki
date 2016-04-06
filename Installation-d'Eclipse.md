@@ -23,3 +23,5 @@ Dans la catégorie « General Purpose Tools », sélectioner `Remote System Ex
 [[https://github.com/Bloub/ProjetDomo/blob/master/img/install_rse_2.png]]
 
 « Next », acceptez les conditions, « Finish », et redémarrez Eclipse.
+
+Vous pouvez maintenant allez dans [Utilisation d'Eclipse](https://github.com/Bloub/ProjetDomo/wiki/Utilisation-d'Eclipse) à la rubrique "RSE".
