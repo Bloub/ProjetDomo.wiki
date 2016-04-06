@@ -8,7 +8,7 @@ Au démarrage du RPi, il créer un spot wifi auquel il suffit de se connecter co
 
 [Connexion au Raspberry](https://github.com/Bloub/ProjetDomo/wiki/Connexion-au-Raspberry)
 
-[Utilisation d'Eclipse](sdbqsdbùiknjsjkbn)
+[Utilisation d'Eclipse](https://github.com/Bloub/ProjetDomo/wiki/Utilisation-d'Eclipse)
 * Créer un nouveau projet
 * Paramétrer un projet pour utiliser wiringPi
 * Paramétrer un projet pour se connecter au RPi
