@@ -44,6 +44,25 @@ Dans « Remote Systems » → Remote Systems »
 Cela va ouvrir un nouvel onglet dans la partie du bas.
 Clique droit → « New Connection »
 
+Dans la fenêtre qui s'ouvre, choisir « Linux » puis « Next ».
+
+Dans « Host name », entrez l'adresse IP du Rpi ('192.168.4.1').
+« Connection name » permet d'associer un nom à cette connexion.
+[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_1.png]]
+
+Choisir « ssh.files » → « Next »
+« processes.shell.linux » → « Next »
+« ssh.shells » → «Finish»
+[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_vue_2.png]]
+[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_vue_3.png]]
+[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_vue_4.png]]
+
+
+Sur la nouvelle connexion qui est apparue, clique droit → « Connect »
+Entrez le nom d'utilisateur et le mot de passe (`pi` et `raspberry`).
+Maintenant dans « Sftp Files » → « My Home », le contenu du dossier « /home/pi » devrait être affiché.
+[[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_5.png]]
+
 
 
 # Paramétrer un projet pour se connecter au RPi
