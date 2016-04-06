@@ -65,7 +65,7 @@ Maintenant dans « Sftp Files » → « My Home », le contenu du dossier «
 [[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_5.png]]
 
 
-## Création d'une clé RSA
+## Créer d'une clé RSA
 
 Afin d'éviter d'avoir besoin de retaper le mot de passe lors de la connexion au RPi, nous allons générer une clef RSA.
 
@@ -79,7 +79,7 @@ Dans une console, écrire les commandes suivantes :
 [[https://github.com/Bloub/ProjetDomo/blob/master/img/rsa.png]]
 
 
-# Paramétrer un projet por automatiser l'envoi de l'exécutable
+# Paramétrer un projet pour automatiser l'envoi de l'exécutable
 
 Dans cette section, nous allons voir comment faire pour automatiser le transfert de l’exécutable vers le RPi à la fin du build.
 
