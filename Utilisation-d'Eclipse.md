@@ -34,6 +34,7 @@ La version de wiringPi peut avoir changé depuis l'écriture de ces lignes, la f
 
 
 # Se connecter au RPi
+## Créer une connexion avec RSE
 
 Dans le bandeau du haut, « Windows » → « Show View » → « Other ». 
 [[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_vue_1.png]]
@@ -63,6 +64,19 @@ Entrez le nom d'utilisateur et le mot de passe (`pi` et `raspberry`).
 Maintenant dans « Sftp Files » → « My Home », le contenu du dossier « /home/pi » devrait être affiché.
 [[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_5.png]]
 
+
+## Création d'une clé RSA
+
+Afin d'éviter d'avoir besoin de retaper le mot de passe lors de la connexion au RPi, nous allons générer une clef RSA.
+
+Dans une console, écrire les commandes suivantes :
+
+`ssh-keygen`
+(laisser les champs vide, juste taper « Entrer » pour passer à la suite).
+`ssh-copy-id pi@adresseIP`	
+(renseigner le mot de passe utilisateur du Rpi - « raspberry » - quand il est demandé)
+
+[[https://github.com/Bloub/ProjetDomo/blob/master/img/rsa.png]]
 
 
 # Paramétrer un projet pour se connecter au RPi
