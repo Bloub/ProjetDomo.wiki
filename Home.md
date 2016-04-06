@@ -17,6 +17,7 @@ Au démarrage du RPi, il créer un spot wifi auquel il suffit de se connecter co
 ***
 
 Cette partie n'est utile que si vous n'utilisez pas la VM (ou si vous êtes curieux de savoir ce que j'ai fait dessus)
+
 [Installation d'Eclipse](https://github.com/Bloub/ProjetDomo/wiki/Installation-d'Eclipse)
 * [Installation d'Eclipse](https://github.com/Bloub/ProjetDomo/wiki/Installation-d'Eclipse#installation-declipse)
 * [Installation du plugin RSE (Remote System Explorer)](https://github.com/Bloub/ProjetDomo/wiki/Installation-d'Eclipse#installation-du-plugin-rse-remote-system-explorer)
