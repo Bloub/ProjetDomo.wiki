@@ -65,7 +65,7 @@ Maintenant dans « Sftp Files » → « My Home », le contenu du dossier «
 [[https://github.com/Bloub/ProjetDomo/blob/master/img/connexion_5.png]]
 
 
-## Créer d'une clé RSA
+## Créer une clé RSA
 
 Afin d'éviter d'avoir besoin de retaper le mot de passe lors de la connexion au RPi, nous allons générer une clef RSA.
 
