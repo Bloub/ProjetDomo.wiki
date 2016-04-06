@@ -79,7 +79,7 @@ Dans une console, écrire les commandes suivantes :
 [[https://github.com/Bloub/ProjetDomo/blob/master/img/rsa.png]]
 
 
-# Paramétrer un projet pour se connecter au RPi
+# Paramétrer un projet por automatiser l'envoi de l'exécutable
 
 Dans cette section, nous allons voir comment faire pour automatiser le transfert de l’exécutable vers le RPi à la fin du build.
 
