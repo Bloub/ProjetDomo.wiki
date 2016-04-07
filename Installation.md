@@ -17,7 +17,7 @@ Une fois l'opération terminée, insérez la carte SD dans le RPi, y branchez le
 La VM a été faite avec VirtualBox que vous télécharger [ici](https://www.virtualbox.org/wiki/Downloads).
 
 Une fois VirtualBox lancé, cliquer sur « Fichier » → « Importer un appareil virtuel... ».
-Dans la fenêtre qui s'ouvre, aller chercher le fichier « Lubuntu.ova » (que vous pouvez le télécharger [ici](giga) puis « Suivant ».
+Dans la fenêtre qui s'ouvre, aller chercher le fichier « Lubuntu.ova » (que vous pouvez le télécharger [ici](https://www.dropbox.com/s/k12qoxe21kgc0fe/Lubuntu.ova?dl=0) puis « Suivant ».
 La machine devrai fonctionner sans problème en laissant les paramètres tels quels. Cliquer sur « Importer » et l'importation de la machine commencera.
 
 Une fois l'importation fine, la machine virtuelle sera dans la liste, il ne reste plus qu'à double-cliquer dessus pour la lancer et attendre qu'elle finisse de démarrer.
